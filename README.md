@@ -12,5 +12,6 @@ Att minska buggar i produktion genom:
 - kontrollerade releaser
 - rollback-strategier
 
+
 ## 📘 Läs hela white papern
 👉 [White Paper](https://github.com/Medieinstitutet/sys25d-devops-inl-2-HaiT02/blob/main/Stabilare%20releaser%20i%20Roblox%20spel%20(2).pdf)
